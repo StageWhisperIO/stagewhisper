@@ -1,0 +1,21 @@
+{
+  "title": "Third-party licenses",
+  "intro": "StageWhisper is built with open-source software and models made by other people. Each one is listed below with its license and copyright notice.",
+  "searchPlaceholder": "Search by name or license",
+  "shown": "Showing {{shown}} of {{total}}",
+  "loading": "Loading…",
+  "loadFailed": "The license list couldn't be loaded. Restart StageWhisper and try again.",
+  "noMatches": "Nothing matches your search.",
+  "kinds": {
+    "bundled": "Included with the app",
+    "model": "Models the app downloads",
+    "frontend": "Interface libraries",
+    "rust": "Rust crates"
+  },
+  "fields": {
+    "source": "Source",
+    "authors": "Authors",
+    "platforms": "Platforms",
+    "noText": "The package ships no license file. Its license is named above and the full text is at the source address."
+  }
+}
