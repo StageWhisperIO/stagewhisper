@@ -1,0 +1,9 @@
+.panel-surface {
+  --panel-solid: #0b0e16;
+  --text-dimmed: rgba(198, 209, 247, 0.66);
+  --text-muted: rgba(226, 233, 255, 0.76);
+  --color-insight-red: #db8ea5;
+  --color-insight-orange: #d4a054;
+  --color-insight-green: #54b8a8;
+  background-color: var(--panel-solid);
+}

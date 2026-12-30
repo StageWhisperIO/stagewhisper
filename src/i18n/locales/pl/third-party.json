@@ -1,0 +1,21 @@
+{
+  "title": "Licencje komponentów zewnętrznych",
+  "intro": "StageWhisper korzysta z oprogramowania open source i modeli stworzonych przez innych autorów. Poniżej znajdziesz każdy z nich wraz z licencją i informacją o prawach autorskich.",
+  "searchPlaceholder": "Szukaj po nazwie lub licencji",
+  "shown": "Wyświetlono {{shown}} z {{total}}",
+  "loading": "Wczytywanie…",
+  "loadFailed": "Nie udało się wczytać listy licencji. Uruchom StageWhisper ponownie i spróbuj jeszcze raz.",
+  "noMatches": "Nic nie pasuje do wyszukiwania.",
+  "kinds": {
+    "bundled": "Dołączone do aplikacji",
+    "model": "Modele pobierane przez aplikację",
+    "frontend": "Biblioteki interfejsu",
+    "rust": "Biblioteki Rust (crates)"
+  },
+  "fields": {
+    "source": "Źródło",
+    "authors": "Autorzy",
+    "platforms": "Platformy",
+    "noText": "Pakiet nie zawiera pliku licencji. Nazwa licencji jest podana wyżej, a pełny tekst znajdziesz pod adresem źródła."
+  }
+}
